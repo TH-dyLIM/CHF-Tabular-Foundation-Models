@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+external/
+models_fm/
+data/raw_*/
+data/*.pkl
+data/*.npy
+data/chf_tube_nrc.csv
+data/nrc_pdf_source_names.csv
+results/ate_extra/*.pkl
+results/phase3_summary/
+results/phase3_ft/
+results/*.pkl
+.venv*/
+*.log

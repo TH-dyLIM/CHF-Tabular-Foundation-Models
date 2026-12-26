@@ -1,0 +1,17 @@
+# analysis, tables and figures
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pyarrow==27.0.0
+openpyxl==3.1.5
+iapws==1.5.5
+torch==2.7.1
+# model runs (see README for the foundation models)
+xgboost==3.5.0
+lightgbm==4.7.0
+catboost==1.2.10
+optuna==5.1.0
+pytabkit==1.8.0
+tabicl==2.2.1

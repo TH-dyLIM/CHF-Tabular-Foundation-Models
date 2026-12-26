@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "General-purpose tabular foundation models for critical heat flux"
+message: "If you use this code or the corrected rows, please cite the manuscript."
+type: software
+authors:
+  - family-names: Lim
+    given-names: Doyeong
+    email: dylim26@chosun.ac.kr
+    affiliation: "Department of Nuclear Engineering, Chosun University"
+license: MIT
+repository-code: "https://github.com/TH-dyLIM/CHF-Tabular-Foundation-Models"

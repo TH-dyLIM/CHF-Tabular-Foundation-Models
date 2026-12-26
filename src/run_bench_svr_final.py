@@ -1,0 +1,5 @@
+"""Final SVR fit with the best setting among the completed trials (two of the 30 settings had not converged after 8-10 h)."""
+import json, time, numpy as np, pandas as pd, optuna, energy as E, run_bench_all as BA
+out = BA.out; fit = BA.M["SVR"][1]; st = optuna.load_study(study_name="SVR", storage=f"sqlite:///{out.as_posix()}/SVR.db"); T = [t for t in st.trials if t.state == optuna.trial.TrialState.COMPLETE]; b = min(T, key=lambda t: t.value); t0 = time.time(); print(len(T), "completed; best", b.value, b.params, flush=True)
+q = np.exp(fit(b.params, BA.tr, BA.te, 0)); pd.DataFrame(dict(row_id=BA.te.row_id.values, pred=q)).to_parquet(out / "SVR_s0.parquet"); json.dump(dict(params=b.params, val_macro=b.value, completed=len(T), trials=[(t.params, t.value) for t in T]), open(out / "tune_SVR_final.json", "w")); x = (BA.te.split == "test").values
+print("SVR test %.2f %.2f held-out %.2f %.2f  %.0fs" % (E.ape(BA.te[x], q[x]).mean(), E.macro(BA.te[x], q[x]).mean(), E.ape(BA.te, q).mean(), E.macro(BA.te, q).mean(), time.time() - t0), flush=True)

@@ -1,0 +1,32 @@
+{
+ "xgb_nolut2": {
+  "1": {
+   "params": {
+    "kind": "none+Bow",
+    "shot_w": 8.233800761914276,
+    "n_estimators": 2551,
+    "learning_rate": 0.04302584977775141,
+    "max_depth": 5,
+    "min_child_weight": 4.811202305721016,
+    "subsample": 0.6039335723629868,
+    "colsample_bytree": 0.9737697937313698,
+    "reg_lambda": 0.14202485446664712
+   },
+   "value": 0.062410892689180625
+  },
+  "0": {
+   "params": {
+    "kind": "none+Bow",
+    "shot_w": 2.0782188407408584,
+    "n_estimators": 2148,
+    "learning_rate": 0.06896934335588495,
+    "max_depth": 4,
+    "min_child_weight": 4.485021439658139,
+    "subsample": 0.6227346082153842,
+    "colsample_bytree": 0.9369774904396645,
+    "reg_lambda": 9.72185363740478
+   },
+   "value": 0.06741272943262104
+  }
+ }
+}
