@@ -2,7 +2,7 @@
 
 Code, predictions and corrected database rows for the manuscript
 
-**General-purpose tabular foundation models outperform a domain-specific foundation model for critical heat flux prediction across fluids and geometries**
+**General-purpose tabular foundation models outperform domain-specific models for critical heat flux prediction across fluids and geometries**
 Doyeong Lim, Department of Nuclear Engineering, Chosun University, Republic of Korea
 
 Nine general-purpose tabular foundation models are used with frozen weights, and the critical heat flux (CHF) data are supplied only as context. They are compared with CHF-PT, a foundation model trained on CHF data, and with 14 tuned conventional and deep-learning models on the database and partitions of CHF-PT (32,271 points, seven fluids, 15 geometries).
