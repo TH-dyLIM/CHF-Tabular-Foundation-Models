@@ -1,61 +1,61 @@
 source,n,names,purity,name,n_xin_pos
-ref00,384,"{'Unable to find source of these data': np.int64(188), 'Zenkevich from Kirillov data base 1992': np.int64(2), 'Bennett 1965 AERE R5055': np.int64(1)}",0.9842931937172775,Unable to find source of these data,2
-ref01,61,"{'Lowdermilk 1958': np.int64(58), 'Smolin 1962 from Kirillov data base': np.int64(3)}",0.9508196721311475,Lowdermilk 1958,0
-ref02,616,"{'Smolin 1962 from Kirillov data base': np.int64(446), 'Bennett 1965 AERE R5055': np.int64(22), 'Zenkevich from Kirillov data base 1992': np.int64(17)}",0.7770034843205574,Smolin 1962 from Kirillov data base,0
-ref03,11,"{'Swenson 1962': np.int64(9), 'Babcock&Hood 1962': np.int64(2)}",0.8181818181818182,Swenson 1962,0
-ref04,25,"{'Swenson 1962': np.int64(4), 'Hood 1962': np.int64(4), 'Smolin 1979 from Kirillov database 1992': np.int64(4)}",0.17391304347826086,Swenson 1962,0
-ref05,16,"{'Smolin 1979 from Kirillov database 1992': np.int64(4), ""From Kirillov's data base 1992"": np.int64(3), 'Becker et al 1971': np.int64(2)}",0.26666666666666666,Smolin 1979 from Kirillov database 1992,0
-ref06,10,"{'Alessandrini et al 1963': np.int64(6), 'Hood &isakoff 1962': np.int64(3), 'Smolin 1962 from Kirillov data base': np.int64(1)}",0.6,Alessandrini et al 1963,0
-ref07,161,"{'Alessandrini et al 1963': np.int64(129), 'Becker 1965 AE-177 Table 1.1': np.int64(9), 'Zenkevich from Kirillov data base 1992': np.int64(8)}",0.8164556962025317,Alessandrini et al 1963,111
-ref08,749,"{'Becker 1965 AE-177 Table 1.1': np.int64(553), 'Smolin 1962 from Kirillov data base': np.int64(22), 'Zenkevich from Kirillov data base 1992': np.int64(19)}",0.79,Becker 1965 AE-177 Table 1.1,1
-ref09,809,"{'Becker 1963 AE 114 pt2, Also Becker 1965 AE-177 table 1.2': np.int64(482), 'Smolin 1962 from Kirillov data base': np.int64(39), 'Smolin 1979 from Kirillov database 1992': np.int64(31)}",0.7088235294117647,"Becker 1963 AE 114 pt2, Also Becker 1965 AE-177 table 1.2",0
-ref10,752,"{'Becker 1965 AE-177 Table 1.2; some runs are same as in Table 1.2 AE-178': np.int64(492), 'Smolin 1962 from Kirillov data base': np.int64(36), 'Becker 1963 AE 114 pt2, Also Becker 1965 AE-177 table 1.2': np.int64(36)}",0.7592592592592593,Becker 1965 AE-177 Table 1.2; some runs are same as in Table 1.2 AE-178,0
-ref11,169,"{'Becker 1965 AE-177 Table 1.3; some runs are same as in Table 1.3 AE-178': np.int64(105), 'Smolin 1962 from Kirillov data base': np.int64(7), 'Smolin 1979 from Kirillov database 1992': np.int64(4)}",0.8333333333333334,Becker 1965 AE-177 Table 1.3; some runs are same as in Table 1.3 AE-178,0
-ref12,7,{'Bergles 1963': np.int64(7)},1.0,Bergles 1963,0
-ref13,1057,"{'Alekseev 1964 taken from Kirillov data base': np.int64(775), 'Smolin 1979 from Kirillov database 1992': np.int64(21), 'Smolin 1962 from Kirillov data base': np.int64(20)}",0.8796821793416572,Alekseev 1964 taken from Kirillov data base,0
-ref14,342,"{'Peterlongo et al 1966': np.int64(337), 'Smolin 1962 from Kirillov data base': np.int64(4), 'Hood &isakoff 1962': np.int64(1)}",0.9853801169590644,Peterlongo et al 1966,35
-ref15,218,"{'Tong 1994': np.int64(188), 'Becker 1965 AE-177 Table 1.3; some runs are same as in Table 1.3 AE-178': np.int64(1), 'Smolin 1962 from Kirillov data base': np.int64(1)}",0.9791666666666666,Tong 1994,0
-ref16,1,{'Zenkevich et al 1964': np.int64(1)},1.0,Zenkevich et al 1964,0
-ref17,661,"{'Becker et al 1965 AE-178 Table 1.4 and Table 1.4 of AE-177': np.int64(486), 'Unable to find source of these data': np.int64(5), 'Smolin 1962 from Kirillov data base': np.int64(2)}",0.9818181818181818,Becker et al 1965 AE-178 Table 1.4 and Table 1.4 of AE-177,0
-ref18,198,"{'Bennett 1965 AERE R5055': np.int64(114), 'Unable to find source of these data': np.int64(1), 'Hood 1962': np.int64(1)}",0.9827586206896551,Bennett 1965 AERE R5055,0
-ref19,134,{'Burch & Hufschmidt 1965': np.int64(134)},1.0,Burch & Hufschmidt 1965,0
-ref20,218,{'Griffel 1965': np.int64(166)},1.0,Griffel 1965,0
-ref21,289,"{'Hewitt 1965': np.int64(170), 'Griffel 1965': np.int64(3), 'Leung et al 1990': np.int64(1)}",0.9714285714285714,Hewitt 1965,11
-ref22,83,{'Matzner et al 1965': np.int64(83)},1.0,Matzner et al 1965,0
-ref23,17,{'Waters et al 1965': np.int64(17)},1.0,Waters et al 1965,2
-ref24,49,{'Judd & Wilson 1966': np.int64(30)},1.0,Judd & Wilson 1966,0
-ref25,257,"{'Lee 1966 AEEW R479': np.int64(127), 'Judd & Wilson 1966': np.int64(8), 'Hood 1962': np.int64(2)}",0.9136690647482014,Lee 1966 AEEW R479,0
-ref26,151,"{'Era et al 1966': np.int64(150), 'Babcock&Hood 1962': np.int64(1)}",0.9933774834437086,Era et al 1966,89
-ref27,102,"{'Mayinger et al 1966': np.int64(74), 'Becker 1965 AE-177 Table 1.2; some runs are same as in Table 1.2 AE-178': np.int64(1)}",0.9866666666666667,Mayinger et al 1966,2
-ref28,103,{'Babarin et al 1969': np.int64(75)},1.0,Babarin et al 1969,0
-ref29,157,{'Bailey&Lee 1969': np.int64(157)},1.0,Bailey&Lee 1969,0
-ref30,82,{'Dell et al. 1969': np.int64(57)},1.0,Dell et al. 1969,0
-ref31,5252,"{'Zenkevich from Kirillov data base 1992': np.int64(4658), 'Dell et al. 1969': np.int64(2), 'Lee 1966 AEEW R479': np.int64(1)}",0.9993563612958593,Zenkevich from Kirillov data base 1992,0
-ref32,69,{'Becker et al 1970': np.int64(69)},1.0,Becker et al 1970,0
-ref33,29,{'Jens & Lottes 1951': np.int64(29)},1.0,Jens & Lottes 1951,0
-ref34,1435,{'Becker et al 1971': np.int64(987)},1.0,Becker et al 1971,0
-ref35,361,{'Zenkevich 1971 from Kirillov data base': np.int64(361)},1.0,Zenkevich 1971 from Kirillov data base,0
-ref36,835,{'Zenkevich 1974': np.int64(667)},1.0,Zenkevich 1974,0
-ref37,56,{'Nguyen and Yin 1975': np.int64(56)},1.0,Nguyen and Yin 1975,0
-ref38,113,{'Bailey 1977': np.int64(113)},1.0,Bailey 1977,5
-ref39,2928,{'Smolin 1979 from Kirillov database 1992': np.int64(2060)},1.0,Smolin 1979 from Kirillov database 1992,0
-ref40,271,"{""From Kirillov's data base 1992"": np.int64(187)}",1.0,From Kirillov's data base 1992,0
-ref41,128,{'Williams and Beus 1980': np.int64(128)},1.0,Williams and Beus 1980,0
-ref42,116,{'Cheng et al 1983a 1983b': np.int64(88)},1.0,Cheng et al 1983a 1983b,0
-ref43,2401,{'Kirillov 1984 1985': np.int64(2289)},1.0,Kirillov 1984 1985,0
-ref44,117,{'Groeneveld 1985': np.int64(117)},1.0,Groeneveld 1985,0
-ref45,7,{'Nariai et al 1987': np.int64(7)},1.0,Nariai et al 1987,0
-ref46,250,{'Yin et al 1988': np.int64(153)},1.0,Yin et al 1988,0
-ref47,62,"{'Leung et al 1989': np.int64(18), 'Yin et al 1988': np.int64(13)}",0.5806451612903226,Leung et al 1989,0
-ref48,3,{'Leung et al 1990': np.int64(3)},1.0,Leung et al 1990,0
-ref49,194,"{'Olekhnovitch 1991, 1997, 1999': np.int64(93), 'Rudzinski 1999': np.int64(10)}",0.9029126213592233,"Olekhnovitch 1991, 1997, 1999",0
-ref50,7,{'Celata 1992 Revue Thermique': np.int64(7)},1.0,Celata 1992 Revue Thermique,0
-ref51,7,{'Celata and Mariani 1993 compilation Ref 4': np.int64(7)},1.0,Celata and Mariani 1993 compilation Ref 4,0
-ref52,12,{'Jafri 1993': np.int64(12)},1.0,Jafri 1993,0
-ref53,1250,{'Soderquist 1994': np.int64(690)},1.0,Soderquist 1994,0
-ref54,55,"{'Tain 1994': np.int64(32), 'Pabisz&Bergles 1966': np.int64(3), 'Doerffer et al 1997': np.int64(1)}",0.8888888888888888,Tain 1994,0
-ref55,6,{},,,0
-ref56,140,"{'Kureta 1997': np.int64(124), 'Doerffer et al 1999': np.int64(12)}",0.9117647058823529,Kureta 1997,0
-ref57,482,{'Kim et al 2000': np.int64(266)},1.0,Kim et al 2000,0
-ref58,34,{'Baek 2001 from KAIST': np.int64(34)},1.0,Baek 2001 from KAIST,0
-ref59,70,{'SHAN 2004': np.int64(70)},1.0,SHAN 2004,0
+ref00,384,Unable to find source of these data (384),1.0,Unable to find source of these data,2
+ref01,61,Lowdermilk 1958 (61),1.0,Lowdermilk 1958,0
+ref02,616,Smolin 1962 from Kirillov data base (616),1.0,Smolin 1962 from Kirillov data base,0
+ref03,11,Babcock&Hood 1962 (11),1.0,Babcock&Hood 1962,0
+ref04,25,Swenson 1962 (25),1.0,Swenson 1962,0
+ref05,16,Hood 1962 (16),1.0,Hood 1962,0
+ref06,10,Hood &isakoff 1962 (10),1.0,Hood &isakoff 1962,0
+ref07,161,Alessandrini et al 1963 (161),1.0,Alessandrini et al 1963,111
+ref08,749,Becker 1965 AE-177 Table 1.1 (748); Becker 1965 AE-177 Table 1.1 h (1),0.9987,Becker 1965 AE-177 Table 1.1,1
+ref09,809,"Becker 1963 AE 114 pt2, Also Becker 1965 AE-177 table 1.2 (809)",1.0,"Becker 1963 AE 114 pt2, Also Becker 1965 AE-177 table 1.2",0
+ref10,752,Becker 1965 AE-177 Table 1.2; some runs are same as in Table 1.2 AE-178 (745); Becker 1965 AE-177 Table 1.2; some runs are same as in Table 1.2 AE-178 (also in Becker 1964) (7),0.9907,Becker 1965 AE-177 Table 1.2; some runs are same as in Table 1.2 AE-178,0
+ref11,169,Becker 1965 AE-177 Table 1.3; some runs are same as in Table 1.3 AE-178 (169),1.0,Becker 1965 AE-177 Table 1.3; some runs are same as in Table 1.3 AE-178,0
+ref12,7,Bergles 1963 (7),1.0,Bergles 1963,0
+ref13,1057,Alekseev 1964 taken from Kirillov data base (1057),1.0,Alekseev 1964 taken from Kirillov data base,0
+ref14,342,Peterlongo et al 1966 (342),1.0,Peterlongo et al 1966,35
+ref15,218,Tong 1994 (218),1.0,Tong 1994,0
+ref16,1,Zenkevich et al 1964 (1),1.0,Zenkevich et al 1964,0
+ref17,661,Becker et al 1965 AE-178 Table 1.4 and Table 1.4 of AE-177 (661),1.0,Becker et al 1965 AE-178 Table 1.4 and Table 1.4 of AE-177,0
+ref18,198,Bennett 1965 AERE R5055 (198),1.0,Bennett 1965 AERE R5055,0
+ref19,134,Burch & Hufschmidt 1965 (134),1.0,Burch & Hufschmidt 1965,0
+ref20,218,Griffel 1965 (218),1.0,Griffel 1965,0
+ref21,289,Hewitt 1965 (289),1.0,Hewitt 1965,11
+ref22,83,Matzner et al 1965 (83),1.0,Matzner et al 1965,0
+ref23,17,Waters et al 1965 (17),1.0,Waters et al 1965,2
+ref24,49,Judd & Wilson 1966 (49),1.0,Judd & Wilson 1966,0
+ref25,257,Lee 1966 AEEW R479 (257),1.0,Lee 1966 AEEW R479,0
+ref26,151,Era et al 1966 (151),1.0,Era et al 1966,89
+ref27,102,Mayinger et al 1966 (102),1.0,Mayinger et al 1966,2
+ref28,103,Babarin et al 1969 (103),1.0,Babarin et al 1969,0
+ref29,157,Bailey&Lee 1969 (157),1.0,Bailey&Lee 1969,0
+ref30,82,Dell et al. 1969 (82),1.0,Dell et al. 1969,0
+ref31,5252,Zenkevich from Kirillov data base 1992 (5252),1.0,Zenkevich from Kirillov data base 1992,0
+ref32,69,Becker et al 1970 (69),1.0,Becker et al 1970,0
+ref33,29,Jens & Lottes 1951 (29),1.0,Jens & Lottes 1951,0
+ref34,1435,Becker et al 1971 (1435),1.0,Becker et al 1971,0
+ref35,361,Zenkevich 1971 from Kirillov data base (361),1.0,Zenkevich 1971 from Kirillov data base,0
+ref36,835,Zenkevich 1974 (835),1.0,Zenkevich 1974,0
+ref37,56,Nguyen and Yin 1975 (56),1.0,Nguyen and Yin 1975,0
+ref38,113,Bailey 1977 (113),1.0,Bailey 1977,5
+ref39,2928,Smolin 1979 from Kirillov database 1992 (2928),1.0,Smolin 1979 from Kirillov database 1992,0
+ref40,271,From Kirillov's data base 1992 (271),1.0,From Kirillov's data base 1992,0
+ref41,128,Williams and Beus 1980 (128),1.0,Williams and Beus 1980,0
+ref42,116,Cheng et al 1983a 1983b (116),1.0,Cheng et al 1983a 1983b,0
+ref43,2401,Kirillov 1984 1985 (2401),1.0,Kirillov 1984 1985,0
+ref44,117,Groeneveld 1985 (117),1.0,Groeneveld 1985,0
+ref45,7,Nariai et al 1987 (7),1.0,Nariai et al 1987,0
+ref46,250,Yin et al 1988 (250),1.0,Yin et al 1988,0
+ref47,62,Leung et al 1989 (62),1.0,Leung et al 1989,0
+ref48,3,Inasaka & Nariai 1989 (3),1.0,Inasaka & Nariai 1989,0
+ref49,194,"Olekhnovitch 1991, 1997, 1999 (194)",1.0,"Olekhnovitch 1991, 1997, 1999",0
+ref50,7,Celata 1992 Revue Thermique (7),1.0,Celata 1992 Revue Thermique,0
+ref51,7,Celata and Mariani 1993 compilation Ref 4 (7),1.0,Celata and Mariani 1993 compilation Ref 4,0
+ref52,12,Jafri 1993 (12),1.0,Jafri 1993,0
+ref53,1250,Soderquist 1994 (1250),1.0,Soderquist 1994,0
+ref54,55,Tain 1994 (55),1.0,Tain 1994,0
+ref55,6,Pabisz&Bergles 1966 (6),1.0,Pabisz&Bergles 1966,0
+ref56,140,Kureta 1997 (140),1.0,Kureta 1997,0
+ref57,482,Kim et al 2000 (482),1.0,Kim et al 2000,0
+ref58,34,Baek 2001 from KAIST (34),1.0,Baek 2001 from KAIST,0
+ref59,70,SHAN 2004 (70),1.0,SHAN 2004,0
